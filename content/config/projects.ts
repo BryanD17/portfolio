@@ -40,6 +40,30 @@ export const projectOverrides: ProjectOverride[] = [
 
   /* featured */
   {
+    name: "gauntlet",
+    tier: "featured",
+    description:
+      "An AI agent that red-teams other AI agents: seeded adversarial scenarios, weighted rubric scoring, offline replay, and fix PRs gated on human approval.",
+    badges: ["LIVE"],
+  },
+  {
+    name: "certified-automations-crm",
+    tier: "featured",
+    description:
+      "The CRM that runs Certified Automations: 29 modules from pipeline and dialer to invoices and compliance. Next.js 16 and Supabase.",
+    badges: ["PRIVATE"],
+    linkTo: "https://certifiedautomations.com",
+  },
+  {
+    name: "certified-automations-site",
+    tier: "featured",
+    description:
+      "Marketing site for Certified Automations, with a free site audit form saved to Supabase.",
+    badges: ["LIVE", "PRIVATE"],
+    linkTo: "https://certifiedautomations.com",
+    liveUrl: "https://certifiedautomations.com",
+  },
+  {
     name: "SDSUMaps",
     tier: "featured",
     description: "A campus mapping application for San Diego State, built with a four-person team.",
@@ -80,6 +104,12 @@ export const projectOverrides: ProjectOverride[] = [
   },
 
   /* hidden */
+  {
+    name: "gauntlet-scratch-target",
+    tier: "hidden",
+    badges: [],
+    hiddenReason: "Demo target agent for Gauntlet; covered by the Gauntlet card.",
+  },
   {
     name: "futures-engine-architecture",
     tier: "hidden",
