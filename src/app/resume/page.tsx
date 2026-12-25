@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   description:
     "Bryan Djenabia Joseph, CS @ San Diego State '28. Mobile App Developer at Faith in Action, CEO & CTO of Certified Automations. StayFit, Gauntlet, a real-time futures data pipeline and WebMARS.",
   alternates: { canonical: "/resume" },
+  openGraph: {
+    title: "Resume · Bryan Djenabia Joseph",
+    images: [{ url: "/resume-og.png", width: 1200, height: 630, alt: "Bryan Djenabia Joseph resume" }],
+  },
 };
 
 export default function ResumePage() {
@@ -15,7 +19,7 @@ export default function ResumePage() {
       <p className="font-mono text-sm text-[var(--accent)]">~/resume</p>
       <h1 className="mt-2 text-4xl font-semibold tracking-tight">Resume</h1>
       <p className="mt-3 text-[var(--fg-muted)]">
-        One page, updated December 2026. Every link in the PDF is clickable.
+        One page, updated December 2026. Click the preview or open the PDF for clickable links.
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
         <a
@@ -34,19 +38,16 @@ export default function ResumePage() {
           Open in a new tab
         </a>
       </div>
-      <object
-        data={PDF}
-        type="application/pdf"
-        aria-label="Bryan Djenabia Joseph resume"
-        className="mt-8 h-[1100px] w-full rounded-md border border-[var(--border)] bg-white"
-      >
-        <p className="p-6">
-          Your browser can&apos;t show the PDF here.{" "}
-          <a href={PDF} className="underline">
-            Download it instead.
-          </a>
-        </p>
-      </object>
+      <a href={PDF} target="_blank" rel="noopener noreferrer" className="mt-8 block">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/resume-preview.png"
+          alt="Page one of Bryan Djenabia Joseph's resume. Open the PDF for clickable links."
+          width={1275}
+          height={1650}
+          className="w-full rounded-md border border-[var(--border)] bg-white"
+        />
+      </a>
     </main>
   );
 }
