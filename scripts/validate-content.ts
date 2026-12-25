@@ -48,9 +48,15 @@ check("skills", () => skillGroups.forEach((s) => SkillGroupSchema.parse(s)));
 check("project overrides", () => projectOverrides.forEach((p) => ProjectOverrideSchema.parse(p)));
 check("private repo allow-list", () => privateRepos.forEach((p) => PrivateRepoEntrySchema.parse(p)));
 
-check("private allow-list is exactly the three known repos", () => {
+check("private allow-list is exactly the five known repos", () => {
   const names = privateRepos.map((p) => p.name).sort();
-  const expected = ["Futures-Trading-Algorithm", "StayFit---Healthy-lifestyle-", "stayfit-website"];
+  const expected = [
+    "Futures-Trading-Algorithm",
+    "StayFit---Healthy-lifestyle-",
+    "certified-automations-crm",
+    "certified-automations-site",
+    "stayfit-website",
+  ];
   if (JSON.stringify(names) !== JSON.stringify(expected)) {
     throw new Error(`allow-list drift: ${names.join(", ")}`);
   }

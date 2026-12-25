@@ -29,4 +29,12 @@ export const privateRepos: PrivateRepoEntry[] = [
     name: "Futures-Trading-Algorithm",
     linkTo: "https://github.com/BryanD17/futures-engine-architecture",
   },
+  {
+    name: "certified-automations-site",
+    linkTo: "https://certifiedautomations.com",
+  },
+  {
+    name: "certified-automations-crm",
+    linkTo: "https://certifiedautomations.com",
+  },
 ];

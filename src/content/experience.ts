@@ -7,6 +7,42 @@ import type { ExperienceGroup } from "@/content/schema";
  */
 export const experience: ExperienceGroup[] = [
   {
+    organization: "Faith in Action",
+    location: "Remote",
+    combinedSummary:
+      "Mobile app developer for the national faith-based community organizing network, part time through April 2027.",
+    roles: [
+      {
+        organization: "Faith in Action",
+        title: "Mobile App Developer",
+        location: "Remote",
+        startDate: "2027-01",
+        endDate: null,
+        description:
+          "Building the mobile experience for the network's organizing work, working directly with leadership on requirements and a phased delivery plan.",
+        skills: ["Mobile development", "Product requirements", "Stakeholder communication"],
+      },
+    ],
+  },
+  {
+    organization: "Certified Automations",
+    location: "Chicago, IL",
+    combinedSummary:
+      "Founded an AI automation company that audits local businesses for lost revenue, then builds the AI systems and websites that recover it.",
+    roles: [
+      {
+        organization: "Certified Automations",
+        title: "CEO & CTO",
+        location: "Chicago, IL",
+        startDate: "2026-11",
+        endDate: null,
+        description:
+          "Run the business and build everything it sells. Shipped the marketing site (Next.js, Supabase-backed audit form) and the internal CRM: 29 modules including pipeline, dialer, inbox, proposals, invoices, commissions and compliance, with 50+ database migrations, 180+ test files and two-step sign-in.",
+        skills: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "AI automation", "Sales"],
+      },
+    ],
+  },
+  {
     organization: "Discovery Partners Institute (University of Illinois System)",
     program: "Digital Scholars",
     location: "Chicago, IL",

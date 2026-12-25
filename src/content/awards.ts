@@ -1,6 +1,8 @@
 import type { Award, Language, Membership } from "@/content/schema";
 
 export const awards: Award[] = [
+  { title: "Dean's List", detail: "San Diego State, Spring 2026", year: 2026 },
+  { title: "Dean's List", detail: "San Diego State, Fall 2025", year: 2025 },
   { title: "James Dyson Foundation Scholar", year: 2024 },
   { title: "Google Code Summit Hackathon Winner", detail: "Chicago, IL", year: 2024 },
 ];
